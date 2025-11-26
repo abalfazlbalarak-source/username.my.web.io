@@ -47,6 +47,10 @@ if
 }
 function sendSms(){
   const phone="09132041094"
+  const absents=JSON.parse(localStorage.getItem("absent")) || [];
+  let text="n\:لیست غایبین"+absent.join("\n");
+  window.location=`sms:${phone}?body=${encodeURIComponent(text)}`;
   const text="غایبین امروز:"+list.join("\n");
   window.location=`sms:${phone}?body=${encodeURIComponent(text)}`;
 }
+
